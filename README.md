@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+## looking for work!
+
 <!--
 **lois-or-meij-idk/lois-or-meij-idk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
